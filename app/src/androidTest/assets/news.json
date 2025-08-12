@@ -1,0 +1,25 @@
+
+{
+  "DATA_NEWS": [
+    {
+      "title_news": "Mobil",
+      "link_news": "<p>Ini Adalah Mobil</p>",
+      "image_link": "file:///android_asset/mb.jpeg"
+    },
+    {
+      "title_news": "Motor",
+      "link_news": "<p>Ini Adalah Motor</p>",
+      "image_link": "file:///android_asset/mt.jpeg"
+    },
+    {
+      "title_news": "Sepedah",
+      "link_news": "<p>Ini Adalah Sepedah</p>",
+      "image_link": "file:///android_asset/pd.jpeg"
+    },
+    {
+      "title_news": "Truk",
+      "link_news": "<p>Ini Adalah Truk</p>",
+      "image_link": "file:///android_asset/tr.jpeg"
+    }
+  ]
+}
